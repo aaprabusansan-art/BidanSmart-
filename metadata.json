@@ -1,0 +1,6 @@
+{
+  "name": "BidanSmart AI - Sistem Klinik Bidan & Rumah Bersalin",
+  "description": "Sistem manajemen operasional terintegrasi untuk Klinik Bidan & Rumah Bersalin berbasis Smart AI dengan Rekam Medis Digital (ANC, Partograf, PNC, BBL, KB), PWS-KIA, Kasir & Lisensi Komersial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
